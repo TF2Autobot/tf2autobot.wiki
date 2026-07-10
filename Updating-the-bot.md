@@ -11,9 +11,9 @@ Open up a command prompt or terminal/ssh window and navigate to your `tf2autobot
 
 `cd path/to/tf2autobot` OR just `cd tf2autobot` if you follow the instructions in [Downloading the bot on Linux](https://github.com/idinium96/tf2autobot/wiki/Downloading-the-bot-on-Linux).
 
-If your bot is installed on the Desktop you will use
+If your bot is installed on the `C:\` (Windows) you will use
 
-`cd Desktop/tf2autobot`
+`cd C:\tf2autobot`
 (or in Linux/VPS, you probably installed it right in the username directory, so it will be `cd tf2autobot` right after you log in to your machine)
 
 It is recommended to first delete the `node_modules` and `dist` folders.
