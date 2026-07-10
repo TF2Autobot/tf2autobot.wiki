@@ -29,6 +29,8 @@ Type `cd ..` and press enter, until the new line only shows `C:\`;
 OR
 If you prefer to install it on a different partition, then type `<driveLetter>:`, for example `D:`.
 
+Once you're on the right path (`C:\` or wherever it is), run:
+ 
 `git clone https://github.com/TF2Autobot/tf2autobot.git --branch master` to clone the repository and choose the master branch. The master branch contains released code and is considered to be stable.
 
 Once it has been cloned a new folder will be made called `tf2autobot`.
