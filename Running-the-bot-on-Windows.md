@@ -1,8 +1,8 @@
 To run the bot you will open up the command prompt by typing `cmd` in your windows search bar.
 
-Once the command prompt is open you will want to `cd` (Change directory) to your tf2autobot folder. In our example installation, we choose to install the bot on the Desktop. 
+Once the command prompt is open you will want to `cd` (Change directory) to your tf2autobot folder. In our example installation, we choose to install the bot on the `C:\`. 
 
-This means that we will type `cd Desktop\tf2autobot` into the command prompt.
+This means that we will type `cd C:\tf2autobot` into the command prompt.
 
 To start the bot we will type `node dist/app.js`
 
