@@ -20,12 +20,14 @@ Download the LTS version from https://nodejs.org/.
 # Downloading the bot
 Now that you have all the required programs installed we can start with downloading the bot itself.
 
-We will install the bot on the Desktop as an example.
+We will install the bot on the C:\ as an example. It's not recommended to install it on Desktop especially if you have OneDrive enabled.
 To get started open a command prompt by typing `cmd` in your windows search bar.
 
 Now you will type some commands into your command prompt.
 
-`cd Desktop` to navigate to the Desktop.
+Type `cd ..` and press enter, until the new line only shows `C:\`;
+OR
+If you prefer to install it on a different partition, then type `<driveLetter>:`, for example `D:`.
 
 `git clone https://github.com/TF2Autobot/tf2autobot.git --branch master` to clone the repository and choose the master branch. The master branch contains released code and is considered to be stable.
 
@@ -60,7 +62,7 @@ Next up open a command prompt by typing `cmd` in your windows search bar.
 
 Now type in the following commands:
 
-`cd Desktop`
+`cd ..` (until only shows `C:\`; or if you installed in different partition, then just `<driveLetter>:`, example: `D:`)
 
 `git clone https://github.com/TF2Autobot/tf2autobot.git`
 
