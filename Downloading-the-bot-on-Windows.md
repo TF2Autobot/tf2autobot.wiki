@@ -1,10 +1,10 @@
-This page will go through how to download the bot and other required tools on Windows.
+This page will go through how to download (clone) the bot and other required tools on Windows.
 If you just want to get it done check out the [Short version at the bottom.](#short-version)
 # Downloading and installing the required programs
 
 ## Git
 
-The way you download the bot is by using Git.
+The way you clone the bot is by using Git.
 Git is a distributed version-control system for tracking changes in source code during software development (https://en.wikipedia.org/wiki/Git).
 
 It is highly recommended to use git because it makes it **much easier** to install and stay up to date with the latest improvements.
@@ -17,17 +17,19 @@ NodeJS is required to run the bot.
 Download the LTS version from https://nodejs.org/.
 
 
-# Downloading the bot
-Now that you have all the required programs installed we can start with downloading the bot itself.
+# Cloning the bot
+Now that you have all the required programs installed, we can start with cloning the bot itself.
 
-We will install the bot on the C:\ as an example. It's not recommended to install it on Desktop especially if you have OneDrive enabled.
+### ⚠️ **Do not download the bot as a .zip file. Follow the steps to clone the bot.**
+
+We will clone the bot on the C:\ as an example. It's not recommended to clone it on Desktop especially if you have OneDrive enabled.
 To get started open a command prompt by typing `cmd` in your windows search bar.
 
 Now you will type some commands into your command prompt.
 
-Type `cd ..` and press enter, until the new line only shows `C:\`;
+Type `cd ..` and press enter, repeat until the new line only shows `C:\`;
 OR
-If you prefer to install it on a different partition, then type `<driveLetter>:`, for example `D:`.
+If you prefer to clone it on a different partition, then type `<driveLetter>:`, for example `D:`.
 
 Once you're on the right path (`C:\` or wherever it is), run:
  
@@ -64,7 +66,7 @@ Next up open a command prompt by typing `cmd` in your windows search bar.
 
 Now type in the following commands:
 
-`cd ..` (until only shows `C:\`; or if you installed in different partition, then just `<driveLetter>:`, example: `D:`)
+`cd ..` and press Enter (repeat until only shows `C:\`; or if you want to clone in different partition, then just `<driveLetter>:`, example: `D:`)
 
 `git clone https://github.com/TF2Autobot/tf2autobot.git`
 
