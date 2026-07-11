@@ -7,7 +7,7 @@ If you just want to get it done check out the [Short version at the bottom.](#sh
 The way you clone the bot is by using Git.
 Git is a distributed version-control system for tracking changes in source code during software development (https://en.wikipedia.org/wiki/Git).
 
-It is highly recommended to use git because it makes it **much easier** to install and stay up to date with the latest improvements.
+It is highly recommended to use git because it makes it **much easier** to clone and stay up to date with the latest improvements.
 
 Download Git from https://git-scm.com/
 
