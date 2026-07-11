@@ -18,8 +18,8 @@ sudo apt-get install -y nodejs
 ## TypeScript
 Install TypeScript by typing `sudo npm install typescript@latest -g` into your terminal.
 
-# Downloading the bot
-To download the bot from the GitHub repository type
+# Cloning the bot
+To clone the bot from the GitHub repository type
 `git clone https://github.com/TF2Autobot/tf2autobot.git`
 
 Next, navigate to the `tf2autobot` folder by typing
