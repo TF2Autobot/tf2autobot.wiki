@@ -5,7 +5,7 @@
 
 # Installation 
 ### Windows
-- [Downloading the bot](https://github.com/idinium96/tf2autobot/wiki/Downloading-the-bot-on-Windows)
+- [Cloning the bot](https://github.com/idinium96/tf2autobot/wiki/Cloning-the-bot-on-Windows)
 - [Configuring the bot](https://github.com/TF2Autobot/tf2autobot/wiki/Introduction---Configuring-the-bot)
 	- [environment file](https://github.com/TF2Autobot/tf2autobot/wiki/Configuring-the-bot)
 	- [options.json](https://github.com/TF2Autobot/tf2autobot/wiki/Configure-your-options.json-file)
@@ -13,7 +13,7 @@
 ### Linux
 - [Getting a VPS](https://github.com/idinium96/tf2autobot/wiki/Getting-a-VPS)
 	- [IdiNium VPS Services](https://github.com/idinium96/tf2autobot/wiki/IdiNium-VPS-Services)
-- [Downloading the bot](https://github.com/idinium96/tf2autobot/wiki/Downloading-the-bot-on-Linux)
+- [Cloning the bot](https://github.com/idinium96/tf2autobot/wiki/Cloning-the-bot-on-Linux)
 - [Configuring the bot](https://github.com/TF2Autobot/tf2autobot/wiki/Introduction---Configuring-the-bot)
 	- [environment file](https://github.com/TF2Autobot/tf2autobot/wiki/Configuring-the-bot)
 	- [options.json](https://github.com/TF2Autobot/tf2autobot/wiki/Configure-your-options.json-file)
