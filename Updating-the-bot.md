@@ -23,7 +23,7 @@ It is recommended to first delete the `node_modules` and `dist` folders.
 
 After that, you will need to pull the latest changes and install the newest version by typing
 
-`git reset HEAD --hard && git pull --prune && npm install --no-audit && npm run build`
+`git reset HEAD --hard && git pull --prune && npm ci --no-audit && npm run build`
 
 ## Updating the environment file - ecosystem.json
 
@@ -42,7 +42,7 @@ https://github.com/TF2Autobot/tf2autobot/wiki/Running-the-bot-on-Linux#restartin
 Some updates also introduce new variables to your options.json file located in `~/tf2autobot/files/<STEAM_ACCOUNT_NAME>/`.
 You must update your configuration file with the newly added variables mentioned in the release notes. Sometimes it's also necessary to remove old variables.
 
-Please make sure to read the release notes carefully. Otherwise your bot might not function properly.
+Please make sure to read the release notes carefully. Otherwise, your bot might not function properly.
 
 ## You are all set!
 Now all you have to do is restart your bot and you will be running the newest version including all the new variables.
