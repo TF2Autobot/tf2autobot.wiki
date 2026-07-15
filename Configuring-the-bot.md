@@ -275,7 +275,7 @@ You can follow these instructions:
 
 `cd <folderName>`
 
-`npm install`
+`npm ci --no-audit`
 
 `npm run build`
 
