@@ -11,8 +11,9 @@ To install git type `sudo apt install git` into your terminal.
 ## NodeJS
 To install NodeJS type: 
 ```
-curl -sL https://deb.nodesource.com/setup_22.x | sudo -E bash -
+curl -fsSL https://deb.nodesource.com/setup_24.x | sudo -E bash -
 sudo apt-get install -y nodejs
+node -v
 ```
 
 ## TypeScript
@@ -34,8 +35,9 @@ Lastly, compile the codes (to convert from TypeScript to JavaScript codes) by ty
 # Short section
 ```
 sudo apt install git
-curl -sL https://deb.nodesource.com/setup_18.x | sudo -E bash -
+curl -fsSL https://deb.nodesource.com/setup_24.x | sudo -E bash -
 sudo apt-get install -y nodejs
+node -v
 sudo npm install typescript@latest -g
 git clone https://github.com/TF2Autobot/tf2autobot.git
 cd tf2autobot
