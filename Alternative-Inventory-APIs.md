@@ -8,7 +8,7 @@ There currently are two alternative inventory API options. SteamSupply can be pa
 
 Note that if using an alternative inventory API, **you must choose only one option**. While you can switch between them (or back to Steam's official API) later on, only (at most) one at a time may be actively used.
 
-## SteamSupply
+## SteamSupply (probably broken right now, don't use this)
 
 To start using the SteamSupply inventory API, navigate to https://steam.supply/ and click the "Login" button in the top right. This will redirect you to Steam to authenticate you.
 
@@ -29,7 +29,7 @@ To start using the SteamAPIs inventory API, navigate to https://steamapis.com/ a
 
 Once logged in, click your username and avatar in the top right, and click the "Upgrade" option to see a summary of each API endpoint and its price per hour or month. The one we are concerned with is the "Steam > Inventory" API endpoint. Use the hourly and monthly price to determine how much balance you wish to start with. (Note that there are also different options for how often you may use this API; to view pricing for these options, click the "Enable Endpoints" dropdown and select "Steam Inventory". Once that is done, scroll down and click the dropdown under "Inventory Limits" to view the options and pricing for how often the inventory endpoint can be used. Most bot owners should be fine with the minimum limits with no additional payment. Don't click "Save changes" at this point.)
 
-Once you have an idea of how much balance you wish to begin with, click on your name and avatar again, and this time click "Add Funds" in the dropdown. Payment is denominated in euro, and the minimum balance top-up is €5. Choose how many euro you wish to add, then click either the blue PayPal button or the green Bitcoin button to pay with the corresponding method, and follow the instructions.
+Once you have an idea of how much balance you wish to begin with, click on your name and avatar again, and this time click "Add Funds" in the dropdown. Payment is denominated in euro, and the minimum balance top-up is €5. Choose how many euro you wish to add, then click either the blue PayPal button or the green Bitcoin button to pay with the corresponding method and follow the instructions.
 
 Once you have some balance, navigate back to https://steamapis.com/, sign in again if needed, click on your username and avatar, and select "Upgrade" from the dropdown. Click the "Enable Endpoints" field and select "Steam Inventory". (At this point, if you need higher limits, you can select those as well by scrolling down to the "Default" field under "Inventory Limits" and clicking it.) Click "Save changes" when you are done.
 
