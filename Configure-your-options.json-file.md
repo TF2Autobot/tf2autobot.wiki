@@ -50,7 +50,7 @@ Click [`here`](https://github.com/TF2Autobot/tf2autobot/wiki/Library#optionsjson
 
 -   `object1`, it's simply just `object1`
 -   `property1_Obj3`, it will be `object3.property1_Obj3`
--   `property1_Prop2_Obj3`, it will be `object3.property1_Obj3.property1_Prop2_Obj3`
+-   `property2_Obj3_childProperty1`, it will be `object3.property2_Obj3.property2_Obj3_childProperty1`
 
 ### Example:
 
