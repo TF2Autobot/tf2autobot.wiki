@@ -3,10 +3,10 @@
 The [tf2autobot-installer](https://github.com/TF2Autobot/tf2autobot-installer) script provides a quick way to install TF2Autobot with a single command.
 
 This installer will automatically:
-- install the required dependencies
-- download TF2Autobot
-- build the bot
-- prepare it for configuration
+- Install the required dependencies
+- Download TF2Autobot
+- Build the bot
+- Prepare it for configuration
 
 ## Windows 10/11
 
