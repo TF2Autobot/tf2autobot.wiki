@@ -40,7 +40,7 @@ Click [`here`](https://github.com/TF2Autobot/tf2autobot/wiki/Library#optionsjson
 	"object3": {
     	    "property1_Obj3": "valueProperty1_Obj3",
             "property2_Obj3": {
-                "property1_Prop2_Obj3": "valueProperty1_Prop2_Obj3"
+                "property2_Obj3_childProperty1": "valueProperty2_Obj3_childProperty1"
             }
 	}
 }
