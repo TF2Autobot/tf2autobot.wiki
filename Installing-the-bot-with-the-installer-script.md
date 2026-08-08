@@ -1,5 +1,3 @@
-# Installing the bot with the installer script
-
 The [tf2autobot-installer](https://github.com/TF2Autobot/tf2autobot-installer) script provides a quick way to install TF2Autobot with a single command.
 
 This installer will automatically:
