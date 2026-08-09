@@ -16,11 +16,11 @@ If your bot is installed on the `C:\` (Windows) you will use
 `cd C:\tf2autobot`
 (or in Linux/VPS, you probably installed it right in the username directory, so it will be `cd tf2autobot` right after you log in to your machine)
 
-It is recommended to first delete the `node_modules` and `dist` folders.
+<!-- It is recommended to first delete the `node_modules` and `dist` folders.
 
 - On Windows, simply right-click and delete it (or run `rmdir /s /q node_modules dist` on the CMD).
 - On Linux, use `rm -rf node_modules dist` while inside your tf2autobot directory.
-
+-->
 After that, you will need to pull the latest changes and install the newest version by typing
 
 `git reset HEAD --hard && git pull --prune && npm ci --no-audit && npm run build`
