@@ -11,7 +11,7 @@ This installer will automatically:
 Open PowerShell as an administrator and run:
 
 ```powershell
-irm https://raw.githubusercontent.com/TF2Autobot/tf2autobot-installer/main/installer-windows.ps1 | iex
+powershell -ExecutionPolicy Bypass -Command "irm https://raw.githubusercontent.com/TF2Autobot/tf2autobot-installer/main/installer-windows.ps1 | iex"
 ```
 
 ## Linux
