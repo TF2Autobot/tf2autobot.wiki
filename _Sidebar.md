@@ -4,7 +4,7 @@
 - [Differences between tf2-automatic and TF2Autobot](https://github.com/idinium96/tf2autobot/wiki/Differences-between-TF2Autobot-and-tf2-automatic)
 
 # Installation 
-### Using the installer script
+### Using the installer script (Windows/Linux)
 - [Installing the bot with the installer script](https://github.com/TF2Autobot/tf2autobot/wiki/Installing-the-bot-with-the-installer-script)
 ### Windows
 - [Cloning the bot](https://github.com/idinium96/tf2autobot/wiki/Cloning-the-bot-on-Windows)
